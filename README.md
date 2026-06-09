@@ -4,10 +4,10 @@
 
 Building scalable web applications, cloud infrastructure, automation systems, and digital solutions that solve real business problems.
 
-🌐 Portfolio: https://rendifebrian.com
-🏢 Business: https://ild.my.id
-💼 LinkedIn: https://linkedin.com/in/rendifebriann
-📧 Email: [rendifebrian441@gmail.com](mailto:rendifebrian441@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rendifebrian.com-blue?style=for-the-badge)](https://rendifebrian.com)
+[![ILD](https://img.shields.io/badge/Business-ILD-orange?style=for-the-badge)](https://ild.my.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rendi_Febrian-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/rendifebriann)
+[![Email](https://img.shields.io/badge/Email-rendifebrian441@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:rendifebrian441@gmail.com)
 
 ---
 
