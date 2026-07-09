@@ -2,7 +2,7 @@
 
 ### Full Stack Developer • DevOps Engineer • Founder of ILD
 
-> I build systems that run businesses — from shipment management APIs to real-time monitoring dashboards and AI-powered developer tools.
+> I architect logistics systems that move packages across 11+ carriers, build flight management platforms for aviation ops, develop school platforms serving thousands of students, and create open-source AI tools for developers.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rendifebrian.com-blue?style=for-the-badge)](https://rendifebrian.com)
 [![ILD](https://img.shields.io/badge/Business-ILD-orange?style=for-the-badge)](https://ild.my.id)
@@ -13,10 +13,12 @@
 
 ## 🎯 What I Do
 
-- 🚚 **Full Stack Developer** @ Abang Express — building shipment management, tracking systems, and real-time dashboards
-- 🏢 **Founder** @ [Inti Langit Digital (ILD)](https://ild.my.id) — digital agency specializing in web apps, mobile apps, cloud infrastructure, and business automation
-- 🤖 **MCP Server Creator** — building open-source AI tools for Laravel and MySQL that help developers work smarter
-- ☁️ **Cloud & DevOps** — Docker, Cloudflare, Nginx, Jenkins, CI/CD pipelines, Linux server management
+- 📦 **Logistics Platform** @ Abang Express — multi-carrier shipping aggregator integrating 11+ last-mile providers (JNE, JNT, TIKI, Ninja Express, etc.)
+- ✈️ **Flight Management** — aviation schedule management with Docker, k6 load testing, and real-time operations
+- 🏫 **Education Platform** — school management system (registration, exams, e-learning, report cards) serving thousands of users
+- 🏢 **Founder** @ [Inti Langit Digital (ILD)](https://ild.my.id) — digital agency: web & mobile apps, cloud infra, business automation
+- ☁️ **Infrastructure** — VPS self-managed, Cloudflare DNS automation, DDNS SaaS platform, network monitoring
+- 🤖 **Open Source** — [MCP servers for Laravel & MySQL](#-open-source--mcp-servers) that help AI tools understand codebases
 
 ---
 
