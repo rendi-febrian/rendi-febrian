@@ -2,7 +2,7 @@
 
 ### Full Stack Developer • DevOps Engineer • Founder of ILD
 
-> I architect logistics systems that move packages across 11+ carriers, build flight management platforms for aviation ops, develop school platforms serving thousands of students, and create open-source AI tools for developers.
+> I architect multi-carrier shipping platforms that move packages across 11+ last-mile providers, build flight management systems for aviation ops, develop school platforms serving thousands of students, and create open-source AI tools for developers.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-rendifebrian.com-blue?style=for-the-badge)](https://rendifebrian.com)
 [![ILD](https://img.shields.io/badge/Business-ILD-orange?style=for-the-badge)](https://ild.my.id)
@@ -13,7 +13,8 @@
 
 ## 🎯 What I Do
 
-- 📦 **Logistics Platform** @ Abang Express — multi-carrier shipping aggregator integrating 11+ last-mile providers (JNE, JNT, TIKI, Ninja Express, etc.)
+- 📦 **Multi-Carrier Platform** @ [PakDome](https://pakdome.com) — shipping aggregator integrating 11+ last-mile providers (JNE, JNT, TIKI, Ninja Express, etc.)
+- 🚚 **Export Logistics** @ [Abang Express](https://abangexpress.co.id) — shipment management, tracking systems, and real-time dashboards
 - ✈️ **Flight Management** — aviation schedule management with Docker, k6 load testing, and real-time operations
 - 🏫 **Education Platform** — school management system (registration, exams, e-learning, report cards) serving thousands of users
 - 🏢 **Founder** @ [Inti Langit Digital (ILD)](https://ild.my.id) — digital agency: web & mobile apps, cloud infra, business automation
@@ -89,9 +90,9 @@ Official website and information management system for a non-profit foundation.
 
 ---
 
-### 🚚 [Abang Express Ecosystem](https://abangexpress.co.id)
+### 🚚 [Abang Express](https://abangexpress.co.id)
 
-Internal enterprise systems powering a logistics company:
+Export logistics enterprise systems:
 
 * Shipment Management & Real-time Tracking
 * Dashboard Monitoring & Reporting
